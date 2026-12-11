@@ -1,0 +1,81 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Hogwarts Quiz</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header class="header">
+        <h1>Hogwarts Quiz</h1>
+        <p>Descubra quanto você conhece do mundo bruxo!</p>
+    </header>
+
+    <main class="container">
+
+        <section id="startScreen" class="quiz-box">
+
+            <h2>Bem-vindo a Hogwarts!</h2>
+
+            <p>
+                Prepare sua varinha e teste seus conhecimentos
+                sobre os personagens de Harry Potter.
+            </p>
+
+            <button id="startButton">Começar o Quiz</button>
+
+        </section>
+
+        <section id="quizScreen" class="quiz-box hidden">
+
+            <div class="quiz-header">
+                <span id="questionNumber">Pergunta 1</span>
+                <span id="score">Pontos: 0</span>
+            </div>
+
+            <div class="progress-bar">
+                <div id="progress"></div>
+            </div>
+
+            <img id="characterImage" src="" alt="Personagem">
+
+            <h2 id="question">Carregando pergunta...</h2>
+
+            <div id="answers" class="answers"></div>
+
+            <p id="feedback"></p>
+
+            <button id="nextButton" class="hidden">
+                Próxima pergunta
+            </button>
+
+        </section>
+
+        <section id="resultScreen" class="quiz-box hidden">
+
+            <h2>Fim do Quiz!</h2>
+
+            <p id="finalMessage"></p>
+
+            <h3 id="finalScore"></h3>
+
+            <button id="restartButton">Jogar novamente</button>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Projeto acadêmico desenvolvido utilizando a Harry Potter API.</p>
+    </footer>
+
+</body>
+</html>
